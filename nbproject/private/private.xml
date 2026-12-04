@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/tampilan/FormLogin.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/akun/BuatAkun.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/koneksi/KoneksiDB.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/config/database.properties</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/model/Kategori.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/model/Barang.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/dao/KategoriDAO.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/dao/BarangDAO.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/tampilan/FormBarang.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/akun/AkunDAO.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/akun/PasswordUtil.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/uji/UjiModelBarang.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/controller/BarangController.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/koneksi/UjiKoneksi.java</file>
+            <file>file:/D:/Praktikum%20Kezia/PrKoneksiInventori/src/akun/Sesi.java</file>
+        </group>
+    </open-files>
+</project-private>
